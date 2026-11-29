@@ -6,6 +6,9 @@ on the organization profile; this root README explains the repository itself.
 
 ## Use and placement
 
+In a consuming repository's root `AGENTS.md`, link to the
+[shared Kohyr agent policy](AGENTS.md).
+
 | Path | Purpose |
 | --- | --- |
 | [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) | Default contribution and private vulnerability-reporting guidance |
