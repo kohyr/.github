@@ -6,8 +6,9 @@ on the organization profile; this root README explains the repository itself.
 
 ## Use and placement
 
-In a consuming repository's root `AGENTS.md`, link to the
-[shared Kohyr agent policy](AGENTS.md).
+In a consuming repository's root `AGENTS.md`, direct agents to read the
+[shared Kohyr agent policy](https://github.com/kohyr/.github/blob/main/AGENTS.md).
+For Claude Code, use the `@AGENTS.md` import shown in [CLAUDE.md](CLAUDE.md).
 
 | Path | Purpose |
 | --- | --- |
