@@ -1,10 +1,8 @@
 # Kohyr .github
 
-Org-level GitHub defaults and the root agent instruction file for Kohyr
-repositories. This file is read natively by Codex, Cursor, Kilo Code, Grok and
-GitHub Copilot; `CLAUDE.md` imports it for Claude Code, so there is one source
-of truth. Per-repo `AGENTS.md` files add repo-specific rules and never relax
-these.
+Shared agent policy for Kohyr repositories. Follow the link from the consuming
+repository's `AGENTS.md` to load this policy. In this checkout, `CLAUDE.md`
+imports this file. Per-repo `AGENTS.md` files can add restrictions.
 
 ## Shared policy
 
@@ -21,7 +19,8 @@ Do not copy those rules into this file. Cite their stable rule IDs.
 ## Start here
 
 1. Read the repo's own `AGENTS.md`, then this file.
-2. Run `git status` and the repo's check command before any change.
+2. Run `git status` and the target repository's documented checks before any
+   change. In this repo, see [Checks and changes](README.md#checks-and-changes).
 3. Report any check that could not run as "not run" with the reason.
 
 ## Remote work
@@ -42,5 +41,5 @@ UNVERIFIED.
 
 ## Verify before done
 
-Run the repo's check command, record the command and exit result, and never
+Run the applicable checks, record the commands and exit results, and never
 claim an unrun check passed. Stage named paths only, never `git add -A`.
