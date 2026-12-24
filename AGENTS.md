@@ -27,9 +27,14 @@ Do not copy those rules into this file. Cite their stable rule IDs.
 
 - Claude Code, ChatGPT/Codex, Cursor, Grok and Kilo Code Cloud Agents may work
   remotely. Each task names the repository, target branch and scope.
-- Gated actions need named owner approval each time: send, spend, publish,
-  purge or delete, commit, push, merge, open a PR, rotate a secret, or change
-  any remote setting. Checks and review approval never supply merge permission.
+- Owner-owned routine internal development follows shared AG-001 mode (c):
+  commit, push, open PRs and merge after exact-head required checks, current
+  review and the live GitHub ruleset or merge queue. Do not demand renewed
+  owner approval for these routine steps. A named hold or repo-specific rule
+  takes precedence. External sends, spending, product release/publication,
+  purge or deletion, secret rotation, remote settings and permissions still
+  need the owner's specific approval. Green checks alone authorize none of
+  those separately gated effects.
 - One writer per branch. Parallel agents use separate branches.
 - Never open, print or copy secrets, credentials or `.env` files.
 
